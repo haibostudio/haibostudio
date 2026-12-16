@@ -1,16 +1,23 @@
-## Hi there 👋
+# Haibo Studio
 
-<!--
-**haibostudio/haibostudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free software and practical educational resources to help you learn, solve problems, and explore technology.
 
-Here are some ideas to get you started:
+## Software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Application | Description | Download |
+|---|---|---|
+| [Notebook2PDF](https://github.com/haibostudio/Notebook2PDF) | A free, portable Windows application for converting Jupyter notebooks into PDF documents. | [Latest release](https://github.com/haibostudio/Notebook2PDF/releases/latest) |
+
+## About Haibo Studio
+
+Haibo Studio develops practical software tools and educational resources with an emphasis on accessibility, usability, and technical accuracy.
+
+Our goal is to help users learn new skills, solve practical problems, and explore technology through meaningful applications.
+
+## YouTube
+
+Visit [Haibo Studio on YouTube](https://www.youtube.com/@haibostudio) for tutorials, software demonstrations, and educational content.
+
+---
+
+Copyright © 2026 Haibo Studio.
