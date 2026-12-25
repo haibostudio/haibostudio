@@ -2,11 +2,23 @@
 
 Free software and practical educational resources to help you learn, solve problems, and explore technology.
 
-## Software
+## Software Tools
 
-| Application | Description | Download |
-|---|---|---|
-| [Notebook2PDF](https://github.com/haibostudio/Notebook2PDF) | A free, portable Windows application for converting Jupyter notebooks into PDF documents. | [Latest release](https://github.com/haibostudio/Notebook2PDF/releases/latest) |
+Haibo Studio develops practical software tools designed to simplify everyday tasks and improve productivity.
+
+### [Notebook2PDF](https://github.com/haibostudio/Notebook2PDF)
+
+Convert Jupyter notebooks into PDF documents conveniently.
+
+[View Project](https://github.com/haibostudio/Notebook2PDF) · [Download](https://github.com/haibostudio/Notebook2PDF/releases/latest)
+
+### [OfflineQR](https://github.com/haibostudio/OfflineQR)
+
+Create QR codes with ease and privacy.
+
+A free, portable Windows application for generating website, multilingual text, and Wi-Fi QR codes entirely on your device.
+
+[View Project](https://github.com/haibostudio/OfflineQR) · [Download](https://github.com/haibostudio/OfflineQR/releases/latest)
 
 ## About Haibo Studio
 
